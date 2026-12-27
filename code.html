@@ -1,0 +1,496 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What life teaches when you treat every day as a lesson — Freefloatriver</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#D97707',
+        'light-primary': '#00553C',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1F6E52',
+        'light-on-primary-container': '#A1EDCA',
+        'light-secondary': '#496457',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#CBEAD9',
+        'light-on-secondary-container': '#4F6A5D',
+        'light-tertiary': '#723B00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#954F00',
+        'light-on-tertiary-container': '#FFD5B6',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F7FAF6',
+        'light-on-background': '#181C1A',
+        'light-surface': '#F7FAF6',
+        'light-surface-dim': '#D8DBD7',
+        'light-surface-bright': '#F7FAF6',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F4F0',
+        'light-surface-container': '#ECEFEA',
+        'light-surface-container-high': '#E6E9E5',
+        'light-surface-container-highest': '#E0E3DF',
+        'light-on-surface': '#181C1A',
+        'light-surface-variant': '#DAE5DD',
+        'light-on-surface-variant': '#3F4943',
+        'light-outline': '#6F7973',
+        'light-outline-variant': '#BEC9C2',
+        'light-inverse-surface': '#2D312F',
+        'light-inverse-on-surface': '#EEF2ED',
+        'light-inverse-primary': '#8AD6B4',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#8AD6B4',
+        'dark-on-primary': '#003827',
+        'dark-primary-container': '#1F6E52',
+        'dark-on-primary-container': '#A1EDCA',
+        'dark-secondary': '#AFCDBD',
+        'dark-on-secondary': '#1B352A',
+        'dark-secondary-container': '#344F42',
+        'dark-on-secondary-container': '#A1BFAF',
+        'dark-tertiary': '#FFB77D',
+        'dark-on-tertiary': '#4D2600',
+        'dark-tertiary-container': '#954F00',
+        'dark-on-tertiary-container': '#FFD5B6',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#101412',
+        'dark-on-background': '#E0E3DF',
+        'dark-surface': '#101412',
+        'dark-surface-dim': '#101412',
+        'dark-surface-bright': '#363A37',
+        'dark-surface-container-lowest': '#0B0F0D',
+        'dark-surface-container-low': '#181C1A',
+        'dark-surface-container': '#1C201E',
+        'dark-surface-container-high': '#272B28',
+        'dark-surface-container-highest': '#323633',
+        'dark-on-surface': '#E0E3DF',
+        'dark-surface-variant': '#3F4943',
+        'dark-on-surface-variant': '#BEC9C2',
+        'dark-outline': '#89938C',
+        'dark-outline-variant': '#3F4943',
+        'dark-inverse-surface': '#E0E3DF',
+        'dark-inverse-on-surface': '#2D312F',
+        'dark-inverse-primary': '#1B6B4F',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'xl': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Fraunces"', 'sans-serif'],
+        'headline': ['"Fraunces"', 'sans-serif'],
+        'title': ['"Proza Libre"', 'sans-serif'],
+        'body': ['"Proza Libre"', 'sans-serif'],
+        'label': ['"Proza Libre"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '50px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.1px', fontWeight: '500' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Proza+Libre:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Shared Editorial Header -->
+    <header class="border-b border-light-outline-variant bg-light-surface">
+      <div class="max-w-[1120px] mx-auto px-8 h-16 flex items-center justify-between gap-6">
+        <a href="../blog-home/BlogHome.html" class="flex items-center gap-2.5 text-light-on-surface hover:text-light-primary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[22px] text-light-primary" aria-hidden="true">menu_book</span>
+          <span data-design-text-token="headline-sm" class="font-headline text-headline-sm">Freefloatriver</span>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-8">
+          <a href="../blog-home/BlogHome.html#essays" data-design-text-token="label-lg" class="font-label text-label-lg text-light-primary border-b-2 border-light-primary py-5">Writing</a>
+          <a href="../blog-home/BlogHome.html#about" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface py-5 transition-colors duration-state-change">About</a>
+          <a href="https://www.youtube.com/@Freefloatriver" target="_blank" rel="noopener" data-design-text-token="label-lg" class="inline-flex items-center gap-1 font-label text-label-lg text-light-on-surface-variant hover:text-light-primary py-5 transition-colors duration-state-change">
+            <span>YouTube</span>
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">open_in_new</span>
+          </a>
+        </nav>
+
+        <div class="flex items-center gap-3">
+          <!-- COMPONENT: button-with-icon -->
+          <a href="../writing-editor/WritingEditor.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center gap-2 px-4 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">edit_square</span>
+            <span data-design-text-token="label-lg">Write a post</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-[1120px] w-full mx-auto px-8 py-12">
+      <div class="max-w-prose mx-auto flex flex-col gap-10">
+
+        <!-- Back Link -->
+        <div>
+          <a href="../blog-home/BlogHome.html" class="inline-flex items-center gap-1.5 font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_back</span>
+            <span data-design-text-token="label-lg">All writing</span>
+          </a>
+        </div>
+
+        <!-- Article Header -->
+        <article class="flex flex-col gap-8">
+          <header class="flex flex-col gap-5">
+            <div class="flex items-center gap-3">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary bg-light-secondary-container px-3 py-1 rounded-full">Reflections</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">Dec 27, 2026 · 5 min read</span>
+            </div>
+
+            <!-- COMPONENT: typography-display -->
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-light-on-surface text-balance">What life teaches when you treat every day as a lesson</h1>
+
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+              Documenting ordinary moments, gratitude, and unexpected turns—and why writing them down helps us see how far we have come.
+            </p>
+
+            <div class="flex items-center justify-between gap-4 pt-4 border-t border-light-outline-variant">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-light-secondary-container text-light-primary font-headline text-title-lg flex items-center justify-center border border-light-outline-variant" aria-hidden="true">R</div>
+                <div class="flex flex-col">
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Ritika</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Published in Freefloatriver</span>
+                </div>
+              </div>
+
+              <div class="flex items-center gap-2">
+                <!-- COMPONENT: button-icon -->
+                <button id="bookmark-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Bookmark essay" aria-pressed="false" class="inline-flex items-center justify-center w-9 h-9 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface-variant hover:text-light-primary hover:border-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change">
+                  <span id="bookmark-icon" class="material-symbols-outlined text-[20px]">bookmark</span>
+                </button>
+                <a href="../writing-editor/WritingEditor.html" data-component-id="button-tertiary" data-component-type="button" data-component-variant="tertiary" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded text-light-primary font-label text-label-lg hover:bg-light-surface-variant transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">edit</span>
+                  <span data-design-text-token="label-lg">Edit</span>
+                </a>
+              </div>
+            </div>
+          </header>
+
+          <!-- Cover Image -->
+          <figure class="flex flex-col gap-2.5">
+            <img src="images/image_1.png" alt="Sunlit wooden writing desk beside a window with an open linen notebook" class="w-full h-80 object-cover rounded border border-light-outline-variant">
+            <figcaption data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+              Morning notes written before filming for the Freefloatriver YouTube channel.
+            </figcaption>
+          </figure>
+
+          <!-- Essay Body -->
+          <div class="flex flex-col gap-6">
+            <!-- COMPONENT: typography-body -->
+            <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface text-pretty">
+              Life has given me countless experiences—and each one, whether easy or difficult, has arrived as a teacher. When I started documenting my thoughts on Freefloatriver, I wanted a place where those lessons wouldn&#39;t slip away once the day ended.
+            </p>
+
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface text-pretty">
+              As a statistician by education, I am trained to look for patterns in noisy data. Yet in everyday life, the most meaningful patterns only become visible when you pause long enough to reflect on who helped you, who challenged you, and what each moment asked you to learn.
+            </p>
+
+            <blockquote class="border-l-2 border-light-primary pl-6 py-1 my-2">
+              <p data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface italic text-pretty">
+                “Anger and frustration are natural parts of life, but gratitude is a choice we get to make every single morning.”
+              </p>
+            </blockquote>
+
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface pt-2">
+              Writing alongside video
+            </h2>
+
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface text-pretty">
+              Videos carry voice and warmth, while written essays let an idea sit still on the page so you can return to it later. Whether I am sharing a short story, a concept like overfitting in machine learning, or a quiet reflection on gratitude, writing is how I keep learning out loud.
+            </p>
+          </div>
+
+          <!-- Post Footer Actions & Tags -->
+          <div class="pt-6 border-t border-light-outline-variant flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div class="flex flex-wrap items-center gap-2">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant bg-light-surface-container-low px-3 py-1 rounded-full">gratitude</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant bg-light-surface-container-low px-3 py-1 rounded-full">reflections</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant bg-light-surface-container-low px-3 py-1 rounded-full">learning</span>
+            </div>
+
+            <button id="appreciate-btn" type="button" aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-lg hover:border-light-primary hover:text-light-primary transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">favorite</span>
+              <span data-design-text-token="label-lg">Appreciate (<span id="appreciate-count" class="tabular-nums">24</span>)</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- Reader Notes (Comments) -->
+        <section aria-labelledby="notes-heading" class="pt-8 border-t border-light-outline-variant flex flex-col gap-6">
+          <h2 id="notes-heading" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Reader notes</h2>
+
+          <div id="comments-list" class="flex flex-col gap-4">
+            <div class="rounded bg-light-surface-container-lowest border border-light-outline-variant p-5 flex flex-col gap-2">
+              <div class="flex items-center justify-between">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Ananya Sharma</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">Dec 27, 2026</span>
+              </div>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                Came here from your YouTube channel—having a quiet place to read your thoughts alongside the videos is wonderful.
+              </p>
+            </div>
+
+            <div class="rounded bg-light-surface-container-lowest border border-light-outline-variant p-5 flex flex-col gap-2">
+              <div class="flex items-center justify-between">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Rohan Verma</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">Dec 27, 2026</span>
+              </div>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                Loved the line about gratitude being a daily choice. Looking forward to more statistics notes here too.
+              </p>
+            </div>
+          </div>
+
+          <form id="comment-form" class="rounded bg-light-surface-container-low border border-light-outline-variant p-5 flex flex-col gap-4">
+            <label class="flex flex-col gap-1.5">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Leave a thought</span>
+              <textarea id="comment-input" rows="3" placeholder="Share a reflection on this post..." required class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2.5 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary"></textarea>
+            </label>
+            <div class="flex justify-end">
+              <!-- COMPONENT: button-primary -->
+              <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="inline-flex items-center justify-center px-5 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg">Post note</span>
+              </button>
+            </div>
+          </form>
+        </section>
+
+      </div>
+    </main>
+
+    <!-- Shared Editorial Footer -->
+    <footer class="border-t border-light-outline-variant bg-light-surface mt-auto">
+      <div class="max-w-[1120px] mx-auto px-8 py-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+          Freefloatriver · Written by Ritika
+        </span>
+        <div class="flex items-center gap-6">
+          <a href="https://www.youtube.com/@Freefloatriver" target="_blank" rel="noopener" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant hover:text-light-primary">YouTube</a>
+          <a href="../blog-home/BlogHome.html#essays" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant hover:text-light-primary">Archive</a>
+          <a href="../writing-editor/WritingEditor.html" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant hover:text-light-primary">Writer Studio</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var postId = new URLSearchParams(window.location.search).get('id');
+      if (postId) {
+        try {
+          var savedPosts = JSON.parse(localStorage.getItem('freefloatriver_posts') || '[]');
+          var post = savedPosts.find(function (p) { return p.id === postId; });
+          if (post) {
+            document.title = post.title + ' — Freefloatriver';
+            var article = document.querySelector('article');
+            if (article) {
+              var catSpan = article.querySelector('header span[data-design-text-token="label-md"]');
+              if (catSpan) catSpan.textContent = post.categoryLabel || 'Reflections';
+              var metaSpan = article.querySelector('header span[data-design-text-token="mono-sm"]');
+              if (metaSpan) metaSpan.textContent = (post.date || 'Today') + ' · ' + (post.readTime || '2 min read');
+              var h1 = article.querySelector('h1');
+              if (h1) h1.textContent = post.title;
+              var sub = article.querySelector('header > p');
+              if (sub) {
+                if (post.subtitle) { sub.textContent = post.subtitle; sub.removeAttribute('hidden'); }
+                else { sub.setAttribute('hidden', ''); }
+              }
+              var editLink = article.querySelector('a[data-component-id="button-tertiary"]');
+              if (editLink) editLink.href = '../writing-editor/WritingEditor.html?id=' + encodeURIComponent(post.id);
+
+              var bodyContainer = article.querySelector('figure + div');
+              if (bodyContainer && post.body) {
+                bodyContainer.innerHTML = '';
+                post.body.split(/\n\n+/).forEach(function (block) {
+                  var trimmed = block.trim();
+                  if (!trimmed) return;
+                  if (trimmed.indexOf('## ') === 0) {
+                    var h2 = document.createElement('h2');
+                    h2.setAttribute('data-design-text-token', 'headline-md');
+                    h2.className = 'font-headline text-headline-md text-light-on-surface pt-2';
+                    h2.textContent = trimmed.slice(3);
+                    bodyContainer.appendChild(h2);
+                  } else if (trimmed.indexOf('> ') === 0) {
+                    var bq = document.createElement('blockquote');
+                    bq.className = 'border-l-2 border-light-primary pl-6 py-1 my-2';
+                    var qp = document.createElement('p');
+                    qp.setAttribute('data-design-text-token', 'headline-sm');
+                    qp.className = 'font-headline text-headline-sm text-light-on-surface italic text-pretty';
+                    qp.textContent = trimmed.slice(2);
+                    bq.appendChild(qp);
+                    bodyContainer.appendChild(bq);
+                  } else {
+                    var p = document.createElement('p');
+                    p.setAttribute('data-design-text-token', 'body-lg');
+                    p.className = 'font-body text-body-lg text-light-on-surface text-pretty';
+                    p.textContent = trimmed;
+                    bodyContainer.appendChild(p);
+                  }
+                });
+              }
+
+              var tagsWrap = article.querySelector('.pt-6.border-t > div');
+              if (tagsWrap && post.tags) {
+                tagsWrap.innerHTML = '';
+                post.tags.forEach(function (t) {
+                  var sp = document.createElement('span');
+                  sp.setAttribute('data-design-text-token', 'label-md');
+                  sp.className = 'font-label text-label-md text-light-on-surface-variant bg-light-surface-container-low px-3 py-1 rounded-full';
+                  sp.textContent = t;
+                  tagsWrap.appendChild(sp);
+                });
+              }
+            }
+          }
+        } catch (e) {}
+      }
+
+      var bookmarkBtn = document.getElementById('bookmark-btn');
+      var bookmarkIcon = document.getElementById('bookmark-icon');
+      if (bookmarkBtn && bookmarkIcon) {
+        bookmarkBtn.addEventListener('click', function () {
+          var pressed = bookmarkBtn.getAttribute('aria-pressed') === 'true';
+          bookmarkBtn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+          bookmarkIcon.style.fontVariationSettings = pressed ? "'FILL' 0" : "'FILL' 1";
+          bookmarkBtn.classList.toggle('text-light-primary', !pressed);
+          bookmarkBtn.classList.toggle('border-light-primary', !pressed);
+        });
+      }
+
+      var appreciateBtn = document.getElementById('appreciate-btn');
+      var appreciateCount = document.getElementById('appreciate-count');
+      if (appreciateBtn && appreciateCount) {
+        appreciateBtn.addEventListener('click', function () {
+          var pressed = appreciateBtn.getAttribute('aria-pressed') === 'true';
+          var count = parseInt(appreciateCount.textContent, 10) || 24;
+          appreciateBtn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+          appreciateCount.textContent = pressed ? String(count - 1) : String(count + 1);
+          appreciateBtn.classList.toggle('bg-light-secondary-container', !pressed);
+          appreciateBtn.classList.toggle('text-light-primary', !pressed);
+          appreciateBtn.classList.toggle('border-light-primary', !pressed);
+        });
+      }
+
+      var commentForm = document.getElementById('comment-form');
+      var commentInput = document.getElementById('comment-input');
+      var commentsList = document.getElementById('comments-list');
+      var commentsKey = 'freefloatriver_comments_' + (postId || 'default');
+
+      function appendComment(authorName, dateLabel, text) {
+        var item = document.createElement('div');
+        item.className = 'rounded bg-light-surface-container-lowest border border-light-outline-variant p-5 flex flex-col gap-2';
+        var header = document.createElement('div');
+        header.className = 'flex items-center justify-between';
+        var author = document.createElement('span');
+        author.className = 'font-title text-title-md text-light-on-surface';
+        author.textContent = authorName;
+        var date = document.createElement('span');
+        date.className = 'font-mono text-mono-sm text-light-on-surface-variant tabular-nums';
+        date.textContent = dateLabel;
+        header.appendChild(author);
+        header.appendChild(date);
+        var body = document.createElement('p');
+        body.className = 'font-body text-body-md text-light-on-surface-variant text-pretty';
+        body.textContent = text;
+        item.appendChild(header);
+        item.appendChild(body);
+        commentsList.appendChild(item);
+      }
+
+      if (commentsList) {
+        try {
+          var savedComments = JSON.parse(localStorage.getItem(commentsKey) || '[]');
+          savedComments.forEach(function (c) { appendComment(c.author, c.date, c.text); });
+        } catch (e) {}
+      }
+
+      if (commentForm && commentInput && commentsList) {
+        commentForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          var text = commentInput.value.trim();
+          if (!text) return;
+          appendComment('You', 'Just now', text);
+          try {
+            var savedComments = JSON.parse(localStorage.getItem(commentsKey) || '[]');
+            savedComments.push({ author: 'You', date: 'Just now', text: text });
+            localStorage.setItem(commentsKey, JSON.stringify(savedComments));
+          } catch (err) {}
+          commentForm.reset();
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
