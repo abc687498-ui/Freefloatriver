@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7faf6">
+  <title>Freefloatriver — Ritika</title>
+  <meta name="description" content="Reflections, stories, and notes on mathematics and data from Freefloatriver.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Proza+Libre:wght@400;500;600&family=Source+Code+Pro:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Freefloatriver home">
+        <svg class="brand-mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 5.5c2.8-.8 5.5-.4 8 1.2v11.8c-2.5-1.6-5.2-2-8-1.2V5.5Z"/><path d="M12 6.7c2.5-1.6 5.2-2 8-1.2v11.8c-2.8-.8-5.5-.4-8 1.2"/></svg>
+        <span class="display-font">Freefloatriver</span>
+      </a>
+      <nav class="nav" aria-label="Primary navigation">
+        <a class="active" href="#essays">Writing</a>
+        <a href="#about">About</a>
+        <a class="external" href="https://www.youtube.com/@Freefloatriver" target="_blank" rel="noopener">YouTube <span aria-hidden="true">↗</span></a>
+      </nav>
+      <a class="button" href="write.html"><span aria-hidden="true">✎</span><span>Write a post</span></a>
+    </div>
+  </header>
+
+  <main class="container home-main">
+    <article class="featured">
+      <img class="featured-image" src="assets/desk.png" alt="A quiet writing desk beside a window">
+      <div class="featured-copy">
+        <div>
+          <div class="meta"><span class="tag">Featured reflection</span><span class="date mono">Dec 27, 2026</span></div>
+          <h1 class="display-font">What life teaches when you treat every day as a lesson</h1>
+          <p>Documenting ordinary moments, gratitude, and unexpected turns—and why writing them down helps us see how far we have come.</p>
+        </div>
+        <div class="featured-footer">
+          <div class="author"><span class="avatar display-font">R</span><div><strong>Ritika</strong><span class="mono">5 min read</span></div></div>
+          <a class="button" href="post.html">Read essay <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </article>
+
+    <section class="section" id="essays">
+      <div class="section-heading">
+        <div><h2 class="display-font">Recent writing</h2><p>Reflections, stories, and math &amp; data notes from Freefloatriver.</p></div>
+        <div class="filters" aria-label="Filter writing">
+          <button class="chip active" data-filter="all" aria-pressed="true">All</button>
+          <button class="chip" data-filter="reflection" aria-pressed="false">Reflection</button>
+          <button class="chip" data-filter="math" aria-pressed="false">Math &amp; Data</button>
+          <button class="chip" data-filter="story" aria-pressed="false">Story</button>
+        </div>
+      </div>
+      <div class="post-grid" id="post-grid">
+        <a class="post-row" href="post.html" data-category="math">
+          <div><span class="tag">Math &amp; Data</span><h3>The quiet art of not overfitting life</h3><p>When you build a model, you learn two ways to be wrong: too little structure, or too much memory.</p></div>
+          <img class="post-thumb" src="assets/desk.png" alt="">
+        </a>
+        <a class="post-row" href="post.html" data-category="story">
+          <div><span class="tag">Story</span><h3>Five things I learned from collecting broken dreams</h3><p>A small story about ambition, patience, and the unexpected shape of hope.</p></div>
+          <img class="post-thumb" src="assets/desk.png" alt="">
+        </a>
+        <a class="post-row" href="post.html" data-category="reflection">
+          <div><span class="tag">Reflection</span><h3>Why the smallest decisions matter</h3><p>Daily practice, attention, and the hidden architecture of a meaningful life.</p></div>
+          <img class="post-thumb" src="assets/desk.png" alt="">
+        </a>
+        <a class="post-row" href="post.html" data-category="math">
+          <div><span class="tag">Math &amp; Data</span><h3>1729 and the beauty of ordinary numbers</h3><p>Ramanujan's famous taxi-cab number is only the beginning of a larger story.</p></div>
+          <img class="post-thumb" src="assets/desk.png" alt="">
+        </a>
+      </div>
+    </section>
+
+    <section class="section" id="videos">
+      <div class="section-heading"><div><h2 class="display-font">Videos &amp; Notes</h2><p>Recent episodes from the Freefloatriver YouTube channel.</p></div></div>
+      <div class="video-grid">
+        <a class="video-card" href="https://www.youtube.com/@Freefloatriver" target="_blank" rel="noopener"><img src="assets/desk.png" alt=""><h3>National Mathematics Day: Ramanujan &amp; 1729</h3></a>
+        <a class="video-card" href="https://www.youtube.com/@Freefloatriver" target="_blank" rel="noopener"><img src="assets/desk.png" alt=""><h3>The Girl Who Collected Broken Dreams</h3></a>
+        <a class="video-card" href="https://www.youtube.com/@Freefloatriver" target="_blank" rel="noopener"><img src="assets/desk.png" alt=""><h3>Overfitting and Underfitting Explained</h3></a>
+      </div>
+    </section>
+
+    <div class="lower-grid" id="about">
+      <section class="about-card"><span class="avatar display-font">R</span><div><h3 class="display-font" style="margin:0">Ritika · Freefloatriver</h3><p>I write about learning, everyday resilience, mathematics, data, and stories that stay with us.</p></div></section>
+      <section class="newsletter"><h3 class="display-font">Read by email</h3><form id="newsletter-form"><input type="email" name="email" placeholder="you@example.com" aria-label="Email address" required><button class="button" type="submit">Subscribe</button></form><p class="feedback" id="newsletter-feedback" aria-live="polite"></p></section>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

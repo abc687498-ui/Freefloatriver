@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Writing Studio — Freefloatriver</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Proza+Libre:wght@400;500;600&family=Source+Code+Pro:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="studio-header">
+    <div class="studio-header-inner">
+      <div class="studio-left"><a class="back-link" href="index.html"><span aria-hidden="true">←</span><span>Back to blog</span></a><span aria-hidden="true">|</span><span class="draft-status" id="draft-status">Draft · Saved just now</span></div>
+      <div class="studio-actions"><span class="word-count mono" id="word-counter">142 words · 1 min read</span><button class="button secondary" id="save-draft-btn" type="button">Save draft</button><button class="button" id="publish-btn" type="button">Publish</button></div>
+    </div>
+  </header>
+  <main class="studio-layout">
+    <aside class="draft-rail">
+      <div class="draft-rail-head"><h2 class="display-font">Drafts</h2><button class="button secondary" id="new-draft-btn" type="button">+ New</button></div>
+      <button class="draft-item active" data-post="humility"><strong>On humility and learning</strong><span class="mono">142 words · Draft</span></button>
+      <button class="draft-item" data-post="overfitting"><strong>Overfitting life</strong><span class="mono">203 words · Draft</span></button>
+    </aside>
+    <section class="editor-main">
+      <div class="editor-inner">
+        <div class="format-bar" aria-label="Formatting toolbar">
+          <button class="format-btn" data-format="heading" title="Heading">H</button>
+          <button class="format-btn" data-format="bold" title="Bold"><strong>B</strong></button>
+          <button class="format-btn" data-format="italic" title="Italic"><em>I</em></button>
+          <button class="format-btn" data-format="quote" title="Quote">“</button>
+          <button class="format-btn" data-format="list" title="List">≡</button>
+          <button class="format-btn" data-format="link" title="Link">↗</button>
+        </div>
+        <textarea class="editor-title" id="post-title" rows="2" aria-label="Post title">On humility and learning</textarea>
+        <textarea class="editor-body" id="post-body" aria-label="Post body" placeholder="Start writing your thoughts...">When you build a model in statistics, you quickly learn two ways to be wrong. Underfitting misses the real story because the model is too simple; overfitting memorizes every bit of noise and breaks the moment new data arrives.
+
+Life often works the same way. Some of us move too quickly for certainty. Others hold every detail so tightly that we can no longer see what is changing.</textarea>
+      </div>
+    </section>
+    <aside class="editor-settings">
+      <div class="setting"><h3>Post details</h3><label for="slug">URL slug</label><input id="slug" value="on-humility-and-learning"></div>
+      <div class="setting"><h3>Tags</h3><div class="tag-list"><span class="tag-edit">statistics ×</span><span class="tag-edit">reflections ×</span></div></div>
+      <div class="setting"><h3>Featured image</h3><img src="assets/desk.png" alt="Writing desk" style="width:100%;height:120px;object-fit:cover;border:1px solid var(--outline);border-radius:4px"></div>
+    </aside>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
